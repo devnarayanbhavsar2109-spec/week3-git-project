@@ -1,2 +1,4 @@
 "# week 3 Git Assignment" 
-this project is used to learn how git works..
+
+Main branch description.
+This file is modified on feature branch.
